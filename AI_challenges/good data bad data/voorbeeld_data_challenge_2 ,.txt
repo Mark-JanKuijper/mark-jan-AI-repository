@@ -1,0 +1,41 @@
+model A , 
+1. correct 94% | 6% potlood
+2. fout 34% | 66% potlood
+3. correct 92% | 8% potlood
+4. correct 83% | 17% potlood
+5. correct 80% | 20% potlood
+
+1. correct 99% | 1% punten-gum
+2. correct79% | 21% punten-gum
+3. fout 0% | 100% punten-gum
+4. fout 0% | 100% punten-gum
+5. fout 40% | 60% punten-gum
+
+model B ,   |noord| zuid | oost | west | diagonaal
+
+muur
+
+1. correct ,west
+2. correct , diagonaal
+3.  correct , noord
+4.  correct oost
+5.  correct zuid
+
+tafel
+1. correct ,west
+2. correct , diagonaal
+3. correct , noord
+4. correct oost
+5. correct zuid
+
+
+|  | Model A (slechte data) | Model B (goede data) |
+| --- | --- | --- |
+| Aantal goed (van 10) | 6 | 10 |
+| Score in procenten | 60 % | 100 % |
+| Wat ging vooral fout? | potlood tegen de muur | nou de zuid van muur van model B ging wel een beetje moeilijk maar bleef wel genoeg bij de correcte |
+model A ging fout vanwege dat het waren andere achtergronden met andere spullen. dus wanneer er de achtergrond voor de potlood was, ging de computer denken van oh deze achtergrond is dezelfde als wat ik had in mijn training dus tuurlijk is het de potlood! Terwijl het was de puntenslijper-gum.
+
+een AI kan een vergissing maken met een auto als het denkt dat de autos met rood kleur moeten boetes krijgen, terwijl het moest focusen met de nummer plaat
+
+zorg ervoor dat de objecten altijd blijven met dezelfde achtergrond en proberen to focusen op de objecten
