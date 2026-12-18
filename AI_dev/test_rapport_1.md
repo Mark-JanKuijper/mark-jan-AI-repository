@@ -74,7 +74,7 @@ gum\_(2) het enige idea dat ik heb is dat de hand in een positie dat de training
 
 \## 2 verbeteringen voor versie 2
 
-1, model dacht dat potlood pen was mogelijk vanwege de richting die het wees, dus meer training data met potlood dat wees in andere directie, 
+1, model dacht dat potlood pen was mogelijk vanwege de richting die het wees, dus meer training data met potlood dat wees in andere directie,
 
 2, model dacht dat gum was potlood mogelijk vanwege de hand positie, dus meer training data met gum in andere hand positie
 
